@@ -59,7 +59,7 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
 
 3. ### OpenELIS Automated Testing Infrastructure 
 
-![qa](https://user-images.githubusercontent.com/29783151/122932700-a010f680-d376-11eb-8728-ff8a6a2d7732.jpg)
+![qa-labed](https://user-images.githubusercontent.com/29783151/122985168-8687a300-d3a6-11eb-9442-efe2305d64ba.jpg)
 
 
 * Collaboratively, business analysts translate requirements into test cases and define from them features, scenarios, steps written in a Behavior Driven Development (BDD) approach through a human readable language, Gherkin.
