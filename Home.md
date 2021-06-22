@@ -32,7 +32,7 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
 
                 Chrome:  src/test/resources/chromedriver/<linux/mac>/chromedriver or src/test/resources/chromedriver/windows/chromedriver.exe
                 Firefox: src/test/resources/firefoxdriver/<linux/mac>/geckodriver or src/test/resources/firefoxdriver/windows/geckodriver.exe
-     * Edit src/test/resources/org/openmrs/uitestframework/test.properties
+     * Edit src/test/resources/test.properties
 
                Set  webdriver=chrome or  webdriver=firefox
                Set headless=false to allow the web browser UI to appear during the test
