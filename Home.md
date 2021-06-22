@@ -40,8 +40,8 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
       * Properties explanation:
 
              webapp.url=https://testing.openelisci.org:8443/OpenELIS-Global [OpenELIS instance URL]
-             login.username=admin [Above OpenELIS instance username]
-             login.password=Admin123 [Above OpenELIS instance password]
+             login.username=itect [Above OpenELIS instance username]
+             login.password=adminADMIN! [Above OpenELIS instance password]
              webdriver=chrome [Browser instance; chrome/firefox]
              headless=true [Launch browser in the background without UI; true/false]
 
