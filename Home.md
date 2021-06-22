@@ -57,7 +57,7 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
           see all the [test projects](https://github.com/I-TECH-UW/openelis-qaframework#running-test-projects)
          
 
-3. ### OpenELIS AUtomated Testing Infrastructure 
+3. ### OpenELIS Automated Testing Infrastructure 
 
 ![qa](https://user-images.githubusercontent.com/29783151/122932700-a010f680-d376-11eb-8728-ff8a6a2d7732.jpg)
 
