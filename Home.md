@@ -1,0 +1,73 @@
+# OpenELIS-Global-2 Automated Testing Framework
+
+### Overview
+openelis-qaframework is the [OpenELIS-Global2](https://github.com/I-TECH-UW/OpenELIS-Global-2)  behaviour driven development (BDD) quality assurance framework. 
+
+BDD brings technical(developers, QA) together with business(non-technical, Business analysts) people to foster collaboration and ease problem-solving.
+
+The Framework uses cucumber for its  BDD test case descriptions and Selenium for Functional Testing
+
+
+1. ### E2E Test Process 
+
+![proces](https://user-images.githubusercontent.com/29783151/122928082-3262cb80-d372-11eb-8ae6-fec739a9ea8c.png)
+
+
+2. ### Setup
+     * Intall Java 
+     * Install Maven 
+     * Install git
+     * Clone the  [openelis-qaframework](https://github.com/I-TECH-UW/openelis-qaframework) and install the dependencies
+
+               git clone https://github.com/I-TECH-UW/openelis-qaframework.git
+               mvn clean install -Dcucumber.filter.tags='@null'
+
+     * In order to test within a real desktop browser, you will need a webdriver to connect to your browser (either firefox or chrome).
+        Download the webdriver version that matches your system and browser version.
+
+          [Chrome](https://chromedriver.chromium.org/downloads)       
+          [Firefox](https://github.com/mozilla/geckodriver/releases)       
+          [Others](https://www.selenium.dev/downloads/)
+     * Move your downloaded browser webdriver into the right locations as follows
+
+                Chrome:  src/test/resources/chromedriver/<linux/mac>/chromedriver or src/test/resources/chromedriver/windows/chromedriver.exe
+                Firefox: src/test/resources/firefoxdriver/<linux/mac>/geckodriver or src/test/resources/firefoxdriver/windows/geckodriver.exe
+     * Edit src/test/resources/org/openmrs/uitestframework/test.properties
+
+               Set  webdriver=chrome or  webdriver=firefox
+               Set headless=false to allow the web browser UI to appear during the test
+
+      * Properties explanation:
+
+             webapp.url=https://testing.openelisci.org:8443/OpenELIS-Global [OpenELIS instance URL]
+             login.username=admin [Above OpenELIS instance username]
+             login.password=Admin123 [Above OpenELIS instance password]
+             webdriver=chrome [Browser instance; chrome/firefox]
+             headless=true [Launch browser in the background without UI; true/false]
+
+      * Running the Tests 
+         The tests are categorised in different groups and can be ran all at once or in the different categories  
+         To run all tests      
+
+                      mvn test
+         To run a specific test category
+
+                      mvn test -Dcucumber.filter.tags='@group'
+
+          see all the [test projects](https://github.com/I-TECH-UW/openelis-qaframework#running-test-projects)
+         
+
+3. ### OpenELIS AUtomated Testing Infrastructure 
+
+![qa](https://user-images.githubusercontent.com/29783151/122932700-a010f680-d376-11eb-8728-ff8a6a2d7732.jpg)
+
+
+* Collaboratively, business analysts translate requirements into test cases and define from them features, scenarios, steps written in a Behavior Driven Development (BDD) approach through a human readable language, Gherkin.
+
+* The feature files are added to the  Automation framework and an automation layer (with step descriptions) is written by a test engineer using Selenium selenium automation framework .
+
+* Running the QA framework locally or in Bamboo CI runs the automated test suite;
+     - This reads the  test.properties and launch RunTest.java(junit with cucumber runner) with the loaded configurations which reads all feature files and locates each respective step description from mapped automation package,
+     - The Automation steps launch the Selenium automation framework  by scenario and each scenarios by step order, steps loads the  pages and return results to the build through its web driver
+     - The build posts test results to [ reports.cucumber.io ](https://reports.cucumber.io/)
+     - The build aslo posts  results  into [Cucumber studio](https://studio.cucumber.io/) and a result green/red label (build status) is displayed on qaframework basing on CI build result.
