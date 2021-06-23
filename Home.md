@@ -58,7 +58,7 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
                       mvn test
          To run a specific test category
 
-                      mvn test -Dcucumber.filter.tags='@group'
+                      mvn test -Dcucumber.filter.tags='@<category>'
 
           see all the [test projects](https://github.com/I-TECH-UW/openelis-qaframework#running-test-projects)
          
