@@ -30,8 +30,14 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
           [Others](https://www.selenium.dev/downloads/)
      * Move your downloaded browser webdriver into the right locations as follows
 
-                Chrome:  src/test/resources/chromedriver/<linux/mac>/chromedriver or src/test/resources/chromedriver/windows/chromedriver.exe
-                Firefox: src/test/resources/firefoxdriver/<linux/mac>/geckodriver or src/test/resources/firefoxdriver/windows/geckodriver.exe
+                Chrome:  
+                        Linux   : src/test/resources/chromedriver/linux/chromedriver 
+                        Mac     : src/test/resources/chromedriver/mac/chromedriver 
+                        Windows : src/test/resources/chromedriver/windows/chromedriver.exe
+                Firefox: 
+                        Linux   : src/test/resources/firefoxdriver/linux/geckodriver  
+                        Mac     : src/test/resources/firefoxdriver/mac/geckodriver 
+                        Windows : src/test/resources/firefoxdriver/windows/geckodriver.exe
      * Edit src/test/resources/test.properties
 
                Set  webdriver=chrome or  webdriver=firefox
