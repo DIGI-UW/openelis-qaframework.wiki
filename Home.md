@@ -10,7 +10,7 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
 
 1. ### E2E Test Process 
 
-![proces](https://user-images.githubusercontent.com/29783151/122928082-3262cb80-d372-11eb-8ae6-fec739a9ea8c.png)
+![proces](https://user-images.githubusercontent.com/29783151/123320424-64268e80-d53a-11eb-8b60-ab7afd3510e4.png)
 
 
 2. ### Setup
