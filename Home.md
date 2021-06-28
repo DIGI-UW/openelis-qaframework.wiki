@@ -51,7 +51,7 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
              webdriver=chrome [Browser instance; chrome/firefox]
              headless=true [Launch browser in the background without UI; true/false]
 
-      * Running the Tests 
+      * Running the Tests     
          The tests are categorised in different groups and can be ran all at once or in the different categories  
          To run all tests      
 
