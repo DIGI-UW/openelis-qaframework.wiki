@@ -28,6 +28,8 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
           [Chrome](https://chromedriver.chromium.org/downloads)       
           [Firefox](https://github.com/mozilla/geckodriver/releases)       
           [Others](https://www.selenium.dev/downloads/)
+
+       **Note**: _The framework comes with version of ChromeDriver that only supports Chrome version 89_ which is supported by the CI server
      * Move your downloaded browser webdriver into the right locations as follows
 
                 Chrome:  
