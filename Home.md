@@ -58,7 +58,7 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
          To run all tests      
 
                       mvn test
-         To run a specific test Feature, you need to filter it by the feature tag ie
+         To run a specific test Feature, you need to filter it by the feature Filter tag ie
 
                       mvn test -Dcucumber.filter.tags='<@tag>'
 
