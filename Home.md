@@ -59,6 +59,7 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
 
                       mvn test
          To run a specific test Feature, you need to filter it by the feature tag ie
+
                       mvn test -Dcucumber.filter.tags='<@tag>'
 
           see all the [test Features/Category with their corresponding filter tags](https://github.com/I-TECH-UW/openelis-qaframework#running-test-projects)
