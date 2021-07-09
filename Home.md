@@ -54,7 +54,7 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
              headless=true [Launch browser in the background without UI; true/false]
 
       * Running the Tests     
-         The tests are categorised in different Features and can be ran all at once or run individual Features/Category
+         The tests are categorised in different Features/Categories and can be ran all at once or run individual Feature/Category     
          To run all tests      
 
                       mvn test
