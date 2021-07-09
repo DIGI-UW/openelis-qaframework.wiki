@@ -54,15 +54,14 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
              headless=true [Launch browser in the background without UI; true/false]
 
       * Running the Tests     
-         The tests are categorised in different groups and can be ran all at once or in the different categories  
+         The tests are categorised in different Features and can be ran all at once or run individual Features/Category
          To run all tests      
 
                       mvn test
-         To run a specific test category
+         To run a specific test Feature, you need to filter it by the feature tag ie
+                      mvn test -Dcucumber.filter.tags='<@tag>'
 
-                      mvn test -Dcucumber.filter.tags='@<category>'
-
-          see all the [test projects](https://github.com/I-TECH-UW/openelis-qaframework#running-test-projects)
+          see all the [test Features/Category with their corresponding filter tags](https://github.com/I-TECH-UW/openelis-qaframework#running-test-projects)
          
 
 3. ### OpenELIS Automated Testing Infrastructure 
