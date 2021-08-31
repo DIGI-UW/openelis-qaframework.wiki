@@ -62,7 +62,7 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
 
                       mvn test -Dcucumber.filter.tags='<@tag>'
 
-          see all the [test Features/Categories ](https://github.com/I-TECH-UW/openelis-qaframework#running-test-projects) with their corresponding filter tags
+          see all the [test Features](https://github.com/I-TECH-UW/openelis-qaframework#running-test-projects) with their corresponding filter tags
          
 
 3. ### OpenELIS Automated Testing Infrastructure 
@@ -72,7 +72,7 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
 
 * Collaboratively, business analysts translate requirements into test cases and define from them features, scenarios, steps written in a Behavior Driven Development (BDD) approach through a human readable language, Gherkin.
 
-* The feature files are added to the  Automation framework and an automation layer (with step descriptions) is written by a test engineer using Selenium selenium automation framework .
+* The feature files are added to the  Automation framework and an automation layer (with step descriptions) is written by a test engineer using Selenium automation framework .
 
 * Running the QA framework locally or in Bamboo CI runs the automated test suite;
      - This reads the  test.properties and launch RunTest.java(junit with cucumber runner) with the loaded configurations which reads all feature files and locates each respective step description from mapped automation package,
