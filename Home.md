@@ -20,7 +20,7 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
      * Clone the  [openelis-qaframework](https://github.com/I-TECH-UW/openelis-qaframework) and install the dependencies
 
                git clone https://github.com/I-TECH-UW/openelis-qaframework.git
-               mvn clean install -Dcucumber.filter.tags='@null'
+               mvn clean install -DskipTests=true
 
      * In order to test within a real desktop browser, you will need a webdriver to connect to your browser (either firefox or chrome).
         Download the webdriver version that matches your system and browser version.
