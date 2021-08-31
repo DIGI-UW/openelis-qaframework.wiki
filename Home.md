@@ -62,7 +62,7 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
 
                       mvn test -Dcucumber.filter.tags='<@tag>'
 
-          see all the [test Features](https://github.com/I-TECH-UW/openelis-qaframework#running-test-projects) with their corresponding filter tags
+          see all the [test Features](https://github.com/I-TECH-UW/openelis-qaframework#test-features) with their corresponding filter tags
          
 
 3. ### OpenELIS Automated Testing Infrastructure 
