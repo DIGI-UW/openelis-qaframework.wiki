@@ -74,7 +74,7 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
 
 * The feature files are added to the  Automation framework and an automation layer (with step descriptions) is written by a test engineer using Selenium automation framework .
 
-* Running the QA framework locally or in GitHUB Actions CI ,runs the automated test suite;
+* Running the QA framework locally or in GitHub Actions CI ,runs the automated test suite;
      - This reads the  test.properties and launch RunTest.java(junit with cucumber runner) with the loaded configurations which reads all feature files and locates each respective step description from mapped automation package,
      - The Automation steps launch the Selenium automation framework  by scenario and each scenarios by step order, steps loads the  pages and return results to the build through its web driver
      - The build posts test results to [ reports.cucumber.io ](https://reports.cucumber.io/)
