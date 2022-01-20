@@ -23,13 +23,21 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
                mvn clean install -DskipTests=true
 
      * In order to test within a real desktop browser, you will need a webdriver to connect to your browser (either firefox or chrome).
+
+        To run with a remote Webdriver in a docker container ,set `webdriver.type=remote`, the default, in the peroperties file  
+        run `docker-compose up ` to start the selenium remote webdriver in docker before running the tests.
+        Access the remote web browser at `http://localhost:7900` , click 'connect' and enter password 'secret' to view the tests executing
+
+        To run with a local Webdriver on the local machine  ,set `webdriver.type=local`,in the peroperties file 
+ 
         Download the webdriver version that matches your system and browser version.
 
           [Chrome](https://chromedriver.chromium.org/downloads)       
           [Firefox](https://github.com/mozilla/geckodriver/releases)       
           [Others](https://www.selenium.dev/downloads/)
 
-       **Note**: The framework comes with the version of ChromeDriver that only supports **Chrome version 92** which is supported by the CI server . Incase your local machine runs with Chrome version 92 , you dont need to download another driver ,skip the next step below
+       **Note**: The framework comes with the version of ChromeDriver that only supports **Chrome version 96** which is supported by the CI 
+        server . Incase your local machine runs with Chrome version 92 , you dont need to download another driver ,skip the next step below
      * Move your downloaded browser webdriver into the right locations as follows
 
                 Chrome:  
@@ -50,6 +58,7 @@ The Framework uses cucumber for its  BDD test case descriptions and Selenium for
              webapp.url=https://testing.openelisci.org:8443/OpenELIS-Global [OpenELIS instance URL]
              login.username=itect [Above OpenELIS instance username]
              login.password=adminADMIN! [Above OpenELIS instance password]
+             webdriver.type=remote [Type of WenDRiver to execute the tests ; remote/local ] 
              webdriver=chrome [Browser instance; chrome/firefox]
              headless=true [Launch browser in the background without UI; true/false]
 
